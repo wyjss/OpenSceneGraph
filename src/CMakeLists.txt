@@ -26,7 +26,7 @@ FOREACH( mylibfolder
         osgTerrain
         osgWidget
         osgPresentation
-        osgQt
+        #osgQt
         osgWrappers/serializers
         osgPlugins
     )
